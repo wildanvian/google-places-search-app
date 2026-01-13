@@ -153,16 +153,8 @@ The app is fully responsive with:
 - [README.md](README.md) - Detailed setup instructions
 - [.env.example](.env.example) - Environment variables template
 
-## 🤝 Contributing
-
-Feel free to fork this project and submit pull requests!
-
-## 📝 License
-
-This project is open source and available under the MIT License.
-
 ## 👨‍💻 Author
 
-**Your Name**
-- GitHub: [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)
-- LinkedIn: [Your LinkedIn](https://linkedin.com/in/your-profile)
+**Wildan Arvianto**
+- GitHub: [@wildanvian](https://github.com/wildanvian)
+- LinkedIn: [wildanvian](https://linkedin.com/in/wildanvian)
